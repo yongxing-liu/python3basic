@@ -9,7 +9,11 @@
 # print('shopping')
 
 a = input()
-a = int(a)
+try:
+    a = int(a)
+except ValueError:
+    print('Invalid input: please enter a number')
+    a = -1
 
 if a == 1:
     print('apple')
@@ -24,7 +28,11 @@ else:
 
 # elif:else if 不能单独使用，代码更加简洁
 a = input()
-a = int(a)
+try:
+    a = int(a)
+except ValueError:
+    print('Invalid input: please enter a number')
+    a = -1
 
 if a == 1:
     print('apple')
