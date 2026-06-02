@@ -15,9 +15,12 @@ import json
 json_str = '[{"name":"mf","age":18,"flag":false},{"name":"mf","age":18}]'  # 字符串
 
 # dict
-student = json.loads(json_str)
-print(type(student))
-print(student)
+try:
+    student = json.loads(json_str)
+    print(type(student))
+    print(student)
+except json.JSONDecodeError as e:
+    print('Invalid JSON string: ' + str(e))
 # print(student['name'])
 # print(student['age'])
 # dict [] ()
