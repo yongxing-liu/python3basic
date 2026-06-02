@@ -1,15 +1,9 @@
 # -*- coding: utf-8 -*-
 
-from enum import Enum
-# 枚举其实是一个类
-class VIP(Enum):
-    YELLOW = 1
-    GREEN = 2
-    BLACK = 3
-    RED = 4
-
-class Common():
-    YELLOW = 1
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+from shared.enums import VIP, Common
 
 # result = VIP.GREEN > VIP.BLACK
 result1 = VIP.GREEN is VIP.GREEN

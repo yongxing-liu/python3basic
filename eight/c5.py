@@ -6,10 +6,10 @@
 # b.实际参数，实参
 # 2.关键字参数
 
-def add(x,y):
-    # 形式参数，形参
-    result = x + y
-    return result
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+from shared.math_utils import add
 
 c = add(y=3,x=2)  # 关键字参数
 # 代码的可读性

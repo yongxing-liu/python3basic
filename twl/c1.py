@@ -2,8 +2,10 @@
 
 # 匿名函数
 
-def add(x,y):
-    return x+y
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+from shared.math_utils import add
 
 print(add(1,2))
 

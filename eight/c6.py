@@ -2,19 +2,12 @@
 
 # 3.默认参数
 
-def print_student_files(name,gender,age,college):
-    print('我叫' + name)
-    print('我今年' + str(age) + '岁')
-    print('我是' + gender + '生')
-    print('我在' + college + '上学')
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+from shared.student_utils import print_student_files
 
 print_student_files('哈哈','男',18,'杨挂小学')
-
-def print_student_files(name,gender='男',age=18,college='杨挂小学'):
-    print('我叫' + name)
-    print('我今年' + str(age) + '岁')
-    print('我是' + gender + '生')
-    print('我在' + college + '上学')
 
 print_student_files('哈哈')
 print('~~~~~~~~~~~~~~~~~~~~~')

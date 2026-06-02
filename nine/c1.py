@@ -8,21 +8,13 @@
 # 实例化
 # 类最基本的作用：封装
 # 类和对象
-class Student():
-    sum = 0
-    name = 'mf'  # 类变量
-    age = 0
-# '类变量' '实例变量'
-    def __init__(self,name,age):  # 实例方法 对象
-        # 构造函数
-        # 初始化对象的属性
-        self.name = name  # 实例变量
-        self.age = age
-        # print('student')
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+from shared.student_utils import Student as BaseStudent
 
-    # 行为 与 特征
-    def do_homework(self):
-        print('homework')
+class Student(BaseStudent):
+    name = 'mf'  # 类变量
 
     @classmethod  # 装饰器 类方法 类本身
     def plus_sum(cls):
