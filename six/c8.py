@@ -3,8 +3,10 @@
     一段小程序
 '''
 
-account = 'qiyue'
-password = '123456'
+import os
+
+account = os.environ.get('APP_ACCOUNT', 'default_user')
+password = os.environ.get('APP_PASSWORD', 'change_me')
 
 print('please input account')
 user_account = input()
