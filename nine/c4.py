@@ -1,23 +1,17 @@
 # -*- coding: utf-8 -*-
 
 # 模版
-class Student():
-    # sum = 0
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+from shared.student_utils import Student as BaseStudent
+
+class Student(BaseStudent):
     name = 'qiyue'
-    age = 0
 
-    # 实例方法
     def __init__(self,name,age):  # self 代表的是实例
-        self.name = name
-        self.age = age
-        # print(age)
-        # print(name)
+        super().__init__(name, age)
         print(self.name)
-        # print('student')
-
-    # 行为 与 特征
-    def do_homework(self):
-        print('homework')
 
 student1 = Student('haha',18)
 print(student1.__dict__)

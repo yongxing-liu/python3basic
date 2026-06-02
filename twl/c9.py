@@ -1,13 +1,9 @@
 # -*- coding: utf-8 -*-
 
-import time
-
-def decorator(func):
-    # key word
-    def wrapper(*args,**kw):  # args通用叫法
-        print(time.time())
-        func(*args,**kw)
-    return wrapper
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+from shared.decorators import time_decorator as decorator
 
 @decorator  # 装饰器的一个语法糖 @符号
 def f1(func_name):

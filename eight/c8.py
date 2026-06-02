@@ -1,12 +1,11 @@
 # -*- coding: utf-8 -*-
 
-def squsum(*param):
-    sum = 0
-    for i in param:
-        sum += i*i
-    print(sum)
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+from shared.math_utils import squsum
 
-squsum(1,2,3,4)
+print(squsum(1,2,3,4))
 
 # def squsum(*param):
 #     sum = 0

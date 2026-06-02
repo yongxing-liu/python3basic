@@ -12,9 +12,10 @@ def funcname(parameter_list):
 # import sys
 # sys.setrecursionlimit(1000)
 
-def add(x,y):
-    result = x + y
-    return result
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+from shared.math_utils import add
 
 def h(code):
     print(code)
